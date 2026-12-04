@@ -11,8 +11,10 @@ You may be interested in:
 
 Rankings:
 
-[![committers.top badge](https://user-badge.committers.top/belarus/kudima03.svg)](https://user-badge.committers.top/belarus/kudima03)
+[![contributor.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fkudima03.json&style=flat)](https://contributor.top/find/?login=kudima03)
 
-[![committers.top badge](https://user-badge.committers.top/belarus_public/kudima03.svg)](https://user-badge.committers.top/belarus_public/kudima03)
+[![contributor.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fkudima03.all.json&style=flat)](https://contributor.top/find/?login=kudima03&tab=all)
 
-[![committers.top badge](https://user-badge.committers.top/belarus_private/kudima03.svg)](https://user-badge.committers.top/belarus_private/kudima03)
+[![contributor.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fkudima03.commits.json&style=flat)](https://contributor.top/find/?login=kudima03&tab=commits)
+
+[![contributor.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fkudima03.world.json&style=flat)](https://contributor.top/find/?login=kudima03&tab=world)
