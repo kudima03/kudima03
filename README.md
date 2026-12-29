@@ -11,10 +11,10 @@ You may be interested in:
 
 Rankings:
 
-[![contributor.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fkudima03.json&style=flat)](https://contributor.top/find/?login=kudima03)
+[![contributors.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributors.top%2Fu%2Fkudima03.json&style=flat)](https://contributors.top/find/?login=kudima03)
 
-[![contributor.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fkudima03.all.json&style=flat)](https://contributor.top/find/?login=kudima03&tab=all)
+[![contributors.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributors.top%2Fu%2Fkudima03.all.json&style=flat)](https://contributors.top/find/?login=kudima03&tab=all)
 
-[![contributor.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fkudima03.commits.json&style=flat)](https://contributor.top/find/?login=kudima03&tab=commits)
+[![contributors.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributors.top%2Fu%2Fkudima03.commits.json&style=flat)](https://contributors.top/find/?login=kudima03&tab=commits)
 
-[![contributor.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributor.top%2Fu%2Fkudima03.world.json&style=flat)](https://contributor.top/find/?login=kudima03&tab=world)
+[![contributors.top](https://img.shields.io/endpoint?url=https%3A%2F%2Fcontributors.top%2Fu%2Fkudima03.world.json&style=flat)](https://contributors.top/find/?login=kudima03&tab=world)
